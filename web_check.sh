@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/bash.
 
 # Ask the user for a website URL
 read -p "Enter a website to check (e.g., google.com): " site
